@@ -12,6 +12,9 @@ This project focuses on analyzing an e-commerce sales dataset to gain valuable b
 - Calculate customer lifetime value (CLV).
 - Use SQL window functions for ranking and business insights.
 
+## Data cleaning using SQl 
+- <a href=""> </a>
+
 ##  Business Insights
 
 - Identified the highest revenue-generating categories.
