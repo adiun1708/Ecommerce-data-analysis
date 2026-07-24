@@ -26,3 +26,15 @@ This project focuses on analyzing an e-commerce sales dataset to gain valuable b
 - Measured customer lifetime value.
 - Compared regional sales performance.
 - Evaluated each category's contribution to total sales.
+
+  # 📊 DAX Measures Created
+
+The following measures were created:
+
+- Total Sales
+- Total Profit
+- Total Orders
+- Average Sales
+- Profit Margin
+
+These measures are used throughout the dashboard for KPI calculations and visualizations.
