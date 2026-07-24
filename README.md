@@ -28,6 +28,7 @@ This project focuses on analyzing an e-commerce sales dataset to gain valuable b
 - Evaluated each category's contribution to total sales.
 
 # Dashborad
+<img width="942" height="495" alt="Screenshot 2026-07-22 193039" src="https://github.com/user-attachments/assets/3a7c5290-3e8d-4dde-8924-b2e1104478e0" />
 <a href="https://github.com/adiun1708/Ecommerce-data-analysis/commit/88b58ed5cf14e78f5b87b9803c671fa6cd14319f"> </a>
 
 
