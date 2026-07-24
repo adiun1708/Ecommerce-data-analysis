@@ -10,3 +10,15 @@ This project focuses on analyzing an e-commerce sales dataset to gain valuable b
 - Find loss-making orders and products.
 - Calculate customer lifetime value (CLV).
 - Use SQL window functions for ranking and business insights.
+
+#  Business Insights
+
+- Identified the highest revenue-generating categories.
+- Ranked the top customers based on total purchases.
+- Identified the best-selling products.
+- Analyzed monthly and yearly sales trends.
+- Detected loss-making orders and products.
+- Calculated profit margin by category.
+- Measured customer lifetime value.
+- Compared regional sales performance.
+- Evaluated each category's contribution to total sales.
