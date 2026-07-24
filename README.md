@@ -13,7 +13,7 @@ This project focuses on analyzing an e-commerce sales dataset to gain valuable b
 - Use SQL window functions for ranking and business insights.
 
 ## Data cleaning using SQl 
-- <a href=""> </a>
+- <a href="https://github.com/adiun1708/Ecommerce-data-analysis/commit/bd6a56d8eef4b2078630cdb5a1aae17521ff5da0"> ecommerce SQl </a>
 
 ##  Business Insights
 
