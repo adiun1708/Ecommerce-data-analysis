@@ -45,3 +45,40 @@ The following measures were created:
 - Profit Margin
 
 These measures are used throughout the dashboard for KPI calculations and visualizations.
+
+# 📈 Dashboard Visualizations
+
+### Sales Analysis
+
+- Sales by Category (Bar Chart)
+- Sales by Sub-Category
+- Monthly Sales Trend
+- Yearly Sales Trend
+
+---
+
+### Customer Analysis
+
+- Top 10 Customers by Sales
+
+---
+
+### Product Analysis
+
+- Top 10 Best-Selling Products
+
+---
+
+### Regional Analysis
+
+- Sales by Region
+- Profit by State (Map)
+
+---
+
+### Business Analysis
+
+- Sales by Segment
+- Sales by Ship Mode
+
+
