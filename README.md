@@ -32,6 +32,8 @@ This project focuses on analyzing an e-commerce sales dataset to gain valuable b
 
 <a href="https://github.com/adiun1708/Ecommerce-data-analysis/commit/9f1aa80e90942f7604b07bb4746a9cf10d60dee6"> </a>
 
+<img width="940" height="416" alt="Screenshot 2026-07-24 214710" src="https://github.com/user-attachments/assets/37e3e97a-8edb-4d98-94c6-91e22a705b43" />
+
 <a href = "https://github.com/adiun1708/Ecommerce-data-analysis/commit/1646ff876004e8ab881fda18c1e28c42bb3717d1"></a>
 
   # 📊 DAX Measures Created
