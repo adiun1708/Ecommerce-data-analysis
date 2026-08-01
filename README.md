@@ -12,8 +12,19 @@ This project focuses on analyzing an e-commerce sales dataset to gain valuable b
 - Calculate customer lifetime value (CLV).
 - Use SQL window functions for ranking and business insights.
 
-## Data cleaning using SQl 
-- <a href="https://github.com/adiun1708/Ecommerce-data-analysis/commit/bd6a56d8eef4b2078630cdb5a1aae17521ff5da0"> ecommerce SQl </a> 
+
+## E-commerce Sales Analysis using SQL
+Project Overview
+
+This project analyzes an e-commerce sales dataset using SQL. The objective is to answer business questions related to sales, customers, products, profits, and regional performance.
+
+Skills Used
+SQL
+Data Cleaning
+Aggregate Functions
+GROUP BY
+ORDER BY
+Window Functions
 
 ##  Business Insights
 
@@ -36,7 +47,7 @@ This project focuses on analyzing an e-commerce sales dataset to gain valuable b
 
 <a href = "https://github.com/adiun1708/Ecommerce-data-analysis/commit/1646ff876004e8ab881fda18c1e28c42bb3717d1"></a>
 
-  # 📊 DAX Measures Created
+  #  DAX Measures Created
 
 The following measures were created:
 
@@ -48,7 +59,7 @@ The following measures were created:
 
 These measures are used throughout the dashboard for KPI calculations and visualizations.
 
-# 📈 Dashboard Visualizations
+# Dashboard Visualizations
 
 ### Sales Analysis
 
@@ -83,4 +94,15 @@ These measures are used throughout the dashboard for KPI calculations and visual
 - Sales by Segment
 - Sales by Ship Mode
 
+## E-commerce Sales Analysis using SQL
+Project Overview
 
+This project analyzes an e-commerce sales dataset using SQL. The objective is to answer business questions related to sales, customers, products, profits, and regional performance.
+
+Skills Used
+SQL
+Data Cleaning
+Aggregate Functions
+GROUP BY
+ORDER BY
+Window Functions
