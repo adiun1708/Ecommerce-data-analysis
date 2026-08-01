@@ -18,7 +18,7 @@ Project Overview
 
 This project analyzes an e-commerce sales dataset using SQL. The objective is to answer business questions related to sales, customers, products, profits, and regional performance.
 
-Skills Used
+Skills Used<br>
 SQL
 Data Cleaning
 Aggregate Functions
